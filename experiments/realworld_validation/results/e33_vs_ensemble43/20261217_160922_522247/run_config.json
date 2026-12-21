@@ -1,0 +1,35 @@
+{
+  "run_id": "20261217_160922_522247",
+  "os": "Windows",
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "conda_env": "pill",
+  "python": "3.11.18",
+  "cuda_build": "13.0",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "ultralytics": "8.4.229",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0"
+  },
+  "precision": "FP32",
+  "amp": false,
+  "device": "cuda:0",
+  "batch": 1,
+  "competition": false,
+  "threshold": 0.25,
+  "excluded_reference_id": 48,
+  "processed_originals": 47,
+  "processed_crops": 17,
+  "e33_source": "results/yolo11s_e33",
+  "e33_checkpoint_sha256": "0c4156da6a736f77cd5e24941fb5e74c2ea3a4aca279c7a5a02cd3a404372292",
+  "ensemble_file_sha256": {
+    "class_map.csv": "7013b6740a96a09d046ebd9c8e81c3379a33deef14093e1771d1839f2da151aa",
+    "faster_rcnn_h2.pt": "314f270cdd257d173b204df570ad403f5502b98d0f136d8d0aef54554958ce18",
+    "h2_classes.json": "7d852d4f74043adc01ef023797e234b124d19a64b8631f2dd3740d30e5a11922",
+    "rtdetr_l_e31.pt": "ce88d9632d63e2b62f28f7be98944a6651d114dfee4a331f2492553e2ed2f86c",
+    "yolo11s_e24.pt": "ffaaacf0a16e1e2517a1812bd6bf89af44a76534b9534ae0d58e1f49d8e37f25",
+    "yolo11s_e33.pt": "0c4156da6a736f77cd5e24941fb5e74c2ea3a4aca279c7a5a02cd3a404372292"
+  },
+  "confidence": "E33: YOLO 출력 점수. 43번: WBF 및 최종 반올림을 거친 점수."
+}

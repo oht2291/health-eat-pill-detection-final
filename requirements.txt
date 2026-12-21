@@ -1,0 +1,15 @@
+# 팀 공통 라이브러리 버전 (Python 3.11)
+# torch, torchvision은 OS마다 설치 명령이 달라서 여기에 넣지 않았다 → docs/environment.md 2단계
+#   팀 기준: torch==2.14.1, torchvision==0.29.1
+# 설치: pip install -r requirements.txt
+# 확인: python scripts/check_env.py
+
+ultralytics==8.4.229
+albumentations==2.0.8
+opencv-python==5.0.0.93
+opencv-python-headless==5.0.0.93
+numpy==2.4.6
+pillow==13.0.0
+pandas==3.1.2
+matplotlib==3.11.2
+ipykernel==7.4.0

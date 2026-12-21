@@ -1,0 +1,10 @@
+status,count
+hold_for_visual_similarity_review,2882
+no_json,2527
+invalid_label,208
+selected,4322
+overlapping_duplicate_boxes,47
+incomplete_or_repeated_label,25
+missing_png,17
+invalid_image_filename,1
+held_out_combination,23

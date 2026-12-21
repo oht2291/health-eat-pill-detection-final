@@ -1,0 +1,100 @@
+{
+  "original": [
+    {
+      "model": "E33",
+      "variant": "original",
+      "images": 47,
+      "detected_images": 34,
+      "boxes": 57,
+      "undetected_images": 13,
+      "detection_rate_pct": 72.3404255319149,
+      "boxes_per_image": 1.2127659574468086
+    },
+    {
+      "model": "앙상블 43",
+      "variant": "original",
+      "images": 47,
+      "detected_images": 29,
+      "boxes": 44,
+      "undetected_images": 18,
+      "detection_rate_pct": 61.702127659574465,
+      "boxes_per_image": 0.9361702127659575
+    }
+  ],
+  "k033878": [
+    {
+      "model": "E33",
+      "code": "K-033878",
+      "boxes": 33,
+      "share_pct": 57.89473684210527
+    },
+    {
+      "model": "앙상블 43",
+      "code": "K-033878",
+      "boxes": 30,
+      "share_pct": 68.18181818181817
+    }
+  ],
+  "agreement": [
+    {
+      "status": "양쪽 검출",
+      "images": 29
+    },
+    {
+      "status": "E33만 검출",
+      "images": 5
+    },
+    {
+      "status": "앙상블만 검출",
+      "images": 0
+    },
+    {
+      "status": "양쪽 미검출",
+      "images": 13
+    }
+  ],
+  "crop_pair_totals": [
+    {
+      "model": "E33",
+      "original_boxes": 22,
+      "crop_boxes": 20
+    },
+    {
+      "model": "앙상블 43",
+      "original_boxes": 20,
+      "crop_boxes": 19
+    }
+  ],
+  "crop_pair_changes": [
+    {
+      "model": "E33",
+      "change": "감소",
+      "images": 4
+    },
+    {
+      "model": "E33",
+      "change": "유지",
+      "images": 11
+    },
+    {
+      "model": "E33",
+      "change": "증가",
+      "images": 2
+    },
+    {
+      "model": "앙상블 43",
+      "change": "감소",
+      "images": 4
+    },
+    {
+      "model": "앙상블 43",
+      "change": "유지",
+      "images": 10
+    },
+    {
+      "model": "앙상블 43",
+      "change": "증가",
+      "images": 3
+    }
+  ]
+}

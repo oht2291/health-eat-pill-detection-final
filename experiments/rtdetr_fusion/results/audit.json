@@ -1,0 +1,67 @@
+{
+  "selected": {
+    "model": "RT-DETR-L",
+    "environment": {
+      "python": "3.11.2",
+      "torch": "2.14.1+cu126",
+      "torchvision": "0.29.1+cu126",
+      "ultralytics": "8.4.229",
+      "cuda": "12.6",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti",
+      "memory_mib": 12282,
+      "precision": "FP32",
+      "amp": false
+    },
+    "setup_s": 111.32916349999869,
+    "selection": "Ultralytics mAP 0.75–0.95, latest tie",
+    "selected_epoch": 31,
+    "map75_95": 0.9743931621136331,
+    "ap95": 0.9266840828740883,
+    "val_images": 871,
+    "classes_scored": 113,
+    "weights": "train/weights/best.pt",
+    "weights_sha256": "ce88d9632d63e2b62f28f7be98944a6651d114dfee4a331f2492553e2ed2f86c",
+    "median_train_s_after_first": 311.16828360000363,
+    "median_val_s_after_first": 40.329320899996674
+  },
+  "epochs": {
+    "y24": 24,
+    "y33": 33,
+    "h2": 21,
+    "h1": 22,
+    "rt": 31
+  },
+  "public_source": "Kaggle Public · 팀 제출 43, 47번",
+  "public": {
+    "63": 0.99957,
+    "89": 0.99957
+  },
+  "images": 842,
+  "rows": 4305,
+  "sha256": {
+    "63": "81f77ffe1bc67a4a316bf267fe64d4dbad1ed07058183053dffb2af252e4c16c",
+    "89": "1ca79b1fc09625f6b2c6fc8798b672f4b59d96007b9fdca4be93bb11054de45a"
+  },
+  "changes": {
+    "scores": 15,
+    "images": 6,
+    "rank_moves": 0,
+    "affected_classes": 0,
+    "top10_moves": 0,
+    "boxes": 2950,
+    "box_images": 842,
+    "max_edge_px": 1.0699999999999932
+  },
+  "share": 0.1,
+  "pair_iou": 0.75,
+  "wbf": [
+    2.0,
+    1.0
+  ],
+  "wbf_iou": 0.55,
+  "rt_nms": 0.7,
+  "rt_min": 0.25,
+  "reference63": "764ef5456768e68ed7cb5607489bb46ed66597778fb3e46fa00b7a17a9dfc333",
+  "reference89": "3389902e6b6d68494b52998a3d580b3b66abfd4c76e2de734a61082543664289",
+  "rt_raw_sha256": "6c50120bd078c4e46df4addb9d2c18efec01084609b60da9fcd5f81c3d6a3eb0"
+}

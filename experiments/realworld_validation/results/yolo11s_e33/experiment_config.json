@@ -1,0 +1,56 @@
+{
+    "experiment_name": "realworld_yolo11s_e33",
+    "experiment_date": "2026-12-17",
+    "purpose": "Potential false-positive analysis on real-world supplements",
+    "model": {
+        "architecture": "YOLO11s",
+        "epoch": 33,
+        "checkpoint": "epoch32.pt",
+        "num_classes": 118,
+        "ensemble": false
+    },
+    "inference": {
+        "imgsz": 640,
+        "conf": 0.25,
+        "iou": 0.7,
+        "device": 0,
+        "batch": 1
+    },
+    "environment": {
+        "python": "3.11.18",
+        "pytorch": "2.14.1+cu130",
+        "ultralytics": "8.4.229",
+        "cuda": "13.0",
+        "gpu": "NVIDIA GeForce RTX 5070"
+    },
+    "dataset": {
+        "source": "Self-captured supplement images",
+        "original_images": 48,
+        "experiment_images": 47,
+        "reference_images": 1,
+        "cropped_images": 17,
+        "ground_truth_available": false,
+        "class_membership_verified": false
+    },
+    "results": {
+        "detected_images": 34,
+        "undetected_images": 13,
+        "detection_occurrence_rate": 0.723404255319149,
+        "total_detections": 57,
+        "max_confidence": 0.9757378101348877,
+        "dominant_class": "K-033878",
+        "dominant_class_count": 33
+    },
+    "crop_comparison": {
+        "paired_images": 17,
+        "original_detections": 22,
+        "cropped_detections": 20
+    },
+    "limitations": [
+        "Ground-truth class membership is not verified.",
+        "Detection occurrence rate is not a false-positive rate.",
+        "Confidence is not a calibrated probability of correctness.",
+        "Cropping changes both image context and relative object size.",
+        "Results are from a single model, not the final ensemble."
+    ]
+}

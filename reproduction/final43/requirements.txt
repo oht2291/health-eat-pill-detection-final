@@ -1,0 +1,11 @@
+# Python 3.11. CUDA / CPU / Apple Silicon용 torch는 장치에 맞게 준비합니다.
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.229
+numpy==2.4.6
+pillow==13.0.0
+opencv-python==5.0.0.93
+scipy==1.17.1
+# 아래 두 기능은 선택 사항입니다.
+# 화면 실행: python -m pip install gradio
+# Jupyter 커널: python -m pip install ipykernel

@@ -1,0 +1,305 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#   Usually these files are written by a python script from a template
+#   before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+*.lcov
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+#   For a library or package, you might want to ignore these files since the code is
+#   intended to run in multiple environments; otherwise, check them in:
+# .python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+# Pipfile.lock
+
+# uv
+#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+# uv.lock
+
+# poetry
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+# poetry.lock
+# poetry.toml
+
+# pdm
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
+#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control
+# pdm.lock
+# pdm.toml
+.pdm-python
+.pdm-build/
+
+# pixi
+#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.
+# pixi.lock
+#   Pixi creates a virtual environment in the .pixi directory, just like venv module creates one
+#   in the .venv directory. It is recommended not to include this directory in version control.
+.pixi/*
+!.pixi/config.toml
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule*
+celerybeat.pid
+
+# Redis
+*.rdb
+*.aof
+*.pid
+
+# RabbitMQ
+mnesia/
+rabbitmq/
+rabbitmq-data/
+
+# ActiveMQ
+activemq-data/
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Conda environments
+conda-meta/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs/Zensical documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+#   JetBrains specific template is maintained in a separate JetBrains.gitignore that can
+#   be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
+#   and can be added to the global gitignore or merged into this file.  For a more nuclear
+#   option (not recommended) you can uncomment the following to ignore the entire idea folder.
+# .idea/
+
+# Abstra
+#   Abstra is an AI-powered process automation framework.
+#   Ignore directories containing user credentials, local state, and settings.
+#   Learn more at https://abstra.io/docs
+.abstra/
+
+# Visual Studio Code
+#   Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore that
+#   can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
+#   and can be added to the global gitignore or merged into this file. However, if you prefer, you
+#   could uncomment the following to ignore the entire vscode folder
+# .vscode/
+# Temporary file for partial code execution
+tempCodeRunnerFile.py
+
+# Ruff stuff:
+.ruff_cache/
+
+# PyPI configuration file
+.pypirc
+
+# Marimo
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Health Eat: 로컬 데이터 및 별도 배포 패키지
+/data/
+/sprint_ai_project1_data/
+/sprint_ai_project1_data.zip
+/realworld_data/
+/realworld_data.zip
+realworld_review.zip
+/final_43/
+/final_43.zip
+/pill118_team/
+/pill118_team.zip
+/OHT_11_13_evidence/
+/OHT_11_13_evidence.zip
+
+# 생성된 학습·추론·재현 출력 (검토한 experiments/**/results/ 근거는 유지)
+/runs/
+/outputs/
+/wandb/
+/tmp/
+/scratch/
+/experiments/**/runs/
+/submission*.csv
+/experiments/realworld_validation/results/**/preview/
+/experiments/realworld_validation/results/**/figures/07_representative_model_comparison.png
+
+# 모델 가중치와 내보낸 추론 모델 (Python 모델 코드와 클래스 매핑은 유지)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.engine
+*.torchscript
+*.tflite
+
+# 개인 실행 환경 및 인증 파일
+.env.*
+!.env.example
+!.env.template
+/.vscode/settings.json
+/.idea/
+.kaggle/
+kaggle.json
+*.pem
+*.p12
+
+# 공개 제출본: 승인 전 별도 로컬 입력과 사진별 산출물
+/config/validation_label_corrections_118.json
+/reproduction/final43/models/
+/reproduction/final43/reference/
+/reproduction/final43/ensemble_raw/
+/reproduction/final43/runs/
+/reproduction/final43/notebooks/
+/experiments/realworld_validation/results/e33_vs_ensemble43/*/crop_pair_comparison.csv
+/experiments/realworld_validation/results/e33_vs_ensemble43/*/detection_results.csv
+/experiments/realworld_validation/results/e33_vs_ensemble43/*/image_comparison.csv
+/experiments/realworld_validation/results/e33_vs_ensemble43/*/image_results.csv
+/experiments/realworld_validation/results/e33_vs_ensemble43/*/input_manifest.csv
+/experiments/realworld_validation/results/e33_vs_ensemble43/*/representative_examples.csv
+/config/bbox_corrections.json
+/config/train_val_split.json
+/ensemble_raw/h1_test_raw.csv
+/ensemble_raw/h2_test_raw.csv
+/ensemble_raw/h2_train_images.csv
+/ensemble_raw/yolo_test_used.csv
+/experiments/realworld_validation/results/e33_vs_ensemble43/20261217_160922_522247/crop_pair_comparison.csv
+/experiments/realworld_validation/results/e33_vs_ensemble43/20261217_160922_522247/detection_results.csv
+/experiments/realworld_validation/results/e33_vs_ensemble43/20261217_160922_522247/image_comparison.csv
+/experiments/realworld_validation/results/e33_vs_ensemble43/20261217_160922_522247/image_results.csv
+/experiments/realworld_validation/results/e33_vs_ensemble43/20261217_160922_522247/input_manifest.csv
+/experiments/realworld_validation/results/e33_vs_ensemble43/20261217_160922_522247/representative_examples.csv
+/experiments/realworld_validation/results/yolo11s_e33/01_image_inventory.csv
+/experiments/realworld_validation/results/yolo11s_e33/02_experiment_manifest.csv
+/experiments/realworld_validation/results/yolo11s_e33/03_class_mapping.csv
+/experiments/realworld_validation/results/yolo11s_e33/04_image_results.csv
+/experiments/realworld_validation/results/yolo11s_e33/05_detection_results.csv
+/experiments/realworld_validation/results/yolo11s_e33/09_crop_image_info.csv
+/experiments/realworld_validation/results/yolo11s_e33/10_crop_image_results.csv
+/experiments/realworld_validation/results/yolo11s_e33/11_crop_detection_results.csv
+/experiments/realworld_validation/results/yolo11s_e33/12_crop_comparison.csv
+/experiments/yolo11m_118/results/submission_yolo11s33_yolo11m22_avg_640_B.csv

@@ -1,0 +1,52 @@
+{
+  "comparison": {
+    "env": {
+      "python": "3.11.2",
+      "torch": "2.14.1+cu126",
+      "ultralytics": "8.4.229",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti"
+    },
+    "split": {
+      "data.yaml": "2d1b2ee6a1cb42b4b4f057aec384a3d094c6019d7e70f9583ef9d0ad5437492f",
+      "split.json": "b44938a3c3d9072ec1c1ddb53714b7075f93c628d006c3f25c98634c738d4988",
+      "summary.json": "e6b8d245f9de29da648507bc1babc901487eadf42e58369cf7432a956dda390a",
+      "class_map.csv": "7013b6740a96a09d046ebd9c8e81c3379a33deef14093e1771d1839f2da151aa",
+      "external_manifest.csv": "0fcde1daa1d60866cadb119530bc812c627c850b9c12560434afb9eba75f2b41"
+    },
+    "validation_edit": "4d69cc6db7dfdca681fff1503cbb5daa7a46b3866bc4bae8493e4640de6d62a3",
+    "inference": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "max_det": 300,
+      "agnostic_nms": false,
+      "device": 0,
+      "verbose": false,
+      "augment": false,
+      "rect": true
+    },
+    "kind": "fused forward FP32 batch 1 synthetic 640x640",
+    "warmup": 30,
+    "iterations_per_round": 100,
+    "rounds": 3,
+    "torch_cuda": "12.6",
+    "tf32_cudnn": true
+  },
+  "conditions": {
+    "conditions": [
+      "original",
+      "small_50",
+      "dark_50",
+      "blur_4",
+      "occlude_25"
+    ],
+    "confidence": 0.25,
+    "match_iou": 0.75,
+    "correction_sha256": "4d69cc6db7dfdca681fff1503cbb5daa7a46b3866bc4bae8493e4640de6d62a3"
+  },
+  "base_sha256": "ffaaacf0a16e1e2517a1812bd6bf89af44a76534b9534ae0d58e1f49d8e37f25",
+  "train": 3877,
+  "validation": 968,
+  "classes": 118,
+  "boxes": 3703
+}
